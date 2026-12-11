@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Grand Amara | Hotel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#home" class="logo">The Grand <span>Amara</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#rooms">Rooms</a><a href="#amenities">Amenities</a>
+    <a href="#gallery">Gallery</a><a href="#booking">Book</a><a href="#manage">Manage</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="eyebrow">Welcome to luxury</p>
+    <h1>Stay where comfort meets elegance</h1>
+    <p>Beautiful rooms, fine dining and a calm spa — all in one place.</p>
+    <a href="#booking" class="btn">Book your stay</a>
+  </div>
+</section>
+
+<section class="stats">
+  <div><b data-count="120">0</b><span>Rooms</span></div>
+  <div><b data-count="15">0</b><span>Years of service</span></div>
+  <div><b data-count="9800">0</b><span>Happy guests</span></div>
+  <div><b data-count="4">0</b><span>Restaurants</span></div>
+</section>
+
+<section id="rooms" class="section">
+  <h2>Our Rooms</h2><p class="sub">Choose the room that fits your trip.</p>
+  <div class="cards" id="roomCards"></div>
+</section>
+
+<section id="amenities" class="section alt">
+  <h2>Amenities</h2><p class="sub">Everything you need for a perfect stay.</p>
+  <div class="amenities">
+    <div><span>🏊</span><h3>Infinity Pool</h3><p>Open 6 AM – 10 PM</p></div>
+    <div><span>🍽️</span><h3>Fine Dining</h3><p>Local & world cuisine</p></div>
+    <div><span>💆</span><h3>Spa & Wellness</h3><p>Massage and sauna</p></div>
+    <div><span>📶</span><h3>Free Wi-Fi</h3><p>Fast internet everywhere</p></div>
+    <div><span>🚗</span><h3>Free Parking</h3><p>Safe and covered</p></div>
+    <div><span>🛎️</span><h3>24/7 Service</h3><p>Always here to help</p></div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <h2>Gallery</h2><p class="sub">Click a photo to view it larger.</p>
+  <div class="gallery">
+    <img src="images/hero.jpg" alt="Hotel exterior"><img src="images/dining.jpg" alt="Restaurant">
+    <img src="images/spa.jpg" alt="Spa and pool"><img src="images/room2.jpg" alt="Suite">
+  </div>
+</section>
+
+<section id="booking" class="section alt">
+  <h2>Book a Room</h2><p class="sub">Fill the form and we will save your booking.</p>
+  <form id="bookingForm" class="form" novalidate>
+    <input id="name" placeholder="Full name" required>
+    <input id="email" type="email" placeholder="Email" required>
+    <input id="phone" placeholder="Phone number" required>
+    <select id="room" required></select>
+    <label>Check-in<input id="checkin" type="date" required></label>
+    <label>Check-out<input id="checkout" type="date" required></label>
+    <select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select>
+    <div class="total" id="total">Total: ₹0</div>
+    <p class="error" id="formError"></p>
+    <button class="btn full" type="submit">Confirm Booking</button>
+  </form>
+</section>
+
+<section id="manage" class="section">
+  <h2>Booking Management</h2><p class="sub">Staff view — all bookings made on this browser.</p>
+  <div class="toolbar">
+    <input id="search" placeholder="Search by guest name...">
+    <select id="filter"><option value="all">All status</option><option>Confirmed</option><option>Checked-in</option><option>Checked-out</option><option>Cancelled</option></select>
+  </div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>ID</th><th>Guest</th><th>Room</th><th>Dates</th><th>Total</th><th>Status</th><th>Action</th></tr></thead>
+    <tbody id="bookingRows"></tbody>
+  </table></div>
+  <p class="empty" id="empty">No bookings yet.</p>
+</section>
+
+<section id="contact" class="section alt">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <div><h3>Address</h3><p>12 Lake View Road, Chennai, India</p><h3>Phone</h3><p>+91 98765 43210</p><h3>Email</h3><p>stay@grandamara.com</p></div>
+    <form id="contactForm" class="form small"><input placeholder="Your name" required><input type="email" placeholder="Your email" required><textarea placeholder="Message" rows="4" required></textarea><button class="btn full">Send Message</button></form>
+  </div>
+</section>
+
+<footer>© 2026 The Grand Amara. All rights reserved.</footer>
+<div class="lightbox" id="lightbox"><img id="lightImg" alt=""></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
